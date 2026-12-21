@@ -1,4 +1,13 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Senior Assistant Manager WIP,Full-time,,3 - 5 Years,"Lahore, Punjab, Pakistan",Textile Manufacturing,2026-12-03,2027-03-21,"Job Responsibilities: Plan and Monitor WIP from cut to pack to ensure balanced and smooth production flow. Manage production planning, order tracking and plan-versus-actual status. Coordinate with PPC, Production, Quality and other departments for timely order completion. Maintain accurate WIP records and prepare daily operational reports. Preferred Qualifications & Skills: Intermediate/Graduation with 5–7 years of relevant experience. Sound knowledge of WIP control, production planning, order tracking, data analysis and reporting. Effective analytical thinking, cross-functional coordination, prioritization, follow-up and communication abilities. No of Position(s): 01 Job Location: US 1-R, Plot No. 253-A, Sundar Industrial Estate, Lahore.",http://usgroup.org,https://pk.linkedin.com/company/usgroup,US Group,https://usgroup.org/assets\images\US-Group-Logo-110x20.png,Textile Manufacturing,1975,Privately Held,http://usgroup.org,"Lahore, Punjab","The name of US Group is synonymous with dependable, industry-focused, and humanized business savviness. We are a family-owned, professionally managed group of companies named after the first-born children, Umer and Siddique, of the two founders, Mian Ahsan and Javed Bhatti.
+
+Since our beginning in 1975, we have been focused on doing well by giving back to all our stakeholders and this planet that we share with more than 8 billion humans and other species.
+
+Customer-intensive collaborative approach, innovation-driven flexible operations, par excellence manufacturing capacity, and highly trained diverse workforce have been our forte for the last 50 years. We started as a denim fabric and apparel manufacturer exporting top-quality products across the globe. Excelling at our core expertise, we ventured into non-denim fabrics and apparel successfully.
+
+The US Group and its verticals of Apparel, Fabrics, and New Ventures are wholly owned subsidiaries of AJ Holdings providing sustainable careers to more than 25,000 people.
+
+Our identity goes beyond just business, it is deeply embedded in serving humanity, community well-being, and nurturing nature. We take pride in being among some of the most responsible companies in Pakistan, publishing yearly sustainability reports on GRI standards. Everyone at US Group shares the goal of making life sustainable by changing mindsets for future-proofing our generations to come.",https://pk.linkedin.com/jobs/view/senior-assistant-manager-wip-at-us-group-4500703890,2027-03-21,
 Senior Zoho Developer,Full-time,Master's Degree,1 - 2 Years,"Islamabad, Punjab, Pakistan",Information Technology & Services,2026-12-15,2027-03-21,"About The Role We are looking for a Senior Zoho Developer who is as comfortable leading people as writing Deluge. You will own the design and delivery of Zoho solutions across the business, lead a small team of 2–3 developers, and set the technical standard for how we build on Zoho. This is a hands-on leadership role. Expect to spend roughly 50–60% of your time designing and building, and the rest mentoring, reviewing, planning, and working with stakeholders. The role suits someone who has delivered complex, multi-app Zoho implementations, has already started guiding other developers, and is excited about where Zoho development is heading: custom widgets, AI-driven automation, and connecting Zoho to AI assistants through the Model Context Protocol (MCP). Key Responsibilities Team Leadership Lead, mentor, and grow a team of 2–3 Zoho developers through regular 1: 1 s, clear goals, and career development support. Plan and assign work in sprints, estimate effort, and keep delivery on track against agreed timelines. Review code (Deluge, Java Script, widget code) and solution designs, and enforce standards for naming, error handling, logging, documentation, and security. Act as the escalation point for technical blockers and production incidents. Build internal playbooks, reusable function libraries, and templates, and run regular knowledge-sharing sessions. Take part in hiring by designing technical assessments, interviewing candidates, and onboarding new team members. Give honest, constructive feedback and contribute to performance reviews. Solution Design & Delivery Run requirement workshops with stakeholders and translate business needs into clear technical designs. Architect end-to-end solutions across Zoho CRM, Creator, Books, Inventory, Desk, People, Projects, Analytics, and other Zoho One apps, choosing the right approach for each need (native configuration, Deluge, widget, Catalyst, or external service). Build and maintain complex Deluge logic: custom functions, workflow rules, blueprints, schedules, custom buttons, and validations. Design and build integrations with third-party systems using REST APIs, webhooks, OAuth 2. 0, Zoho Flow, and connections. Own data model design, data migrations, and data quality across modules and apps. Manage releases using sandboxes, version control, and deployment checklists to minimise production risk. Monitor and optimise performance, API credit consumption, and platform limits. Produce clear technical documentation and solution architecture diagrams. AI & Innovation Identify processes that can be improved or automated using Zia and LLM-based integrations. Prototype and roll out AI-powered features such as lead scoring, ticket classification, document data extraction, and record summarisation. Explore and implement MCP-based connections between Zoho apps and AI assistants, with proper security and access controls. Experience Required Skills & Experience 6+ years in software development, with at least 4 years of hands-on Zoho development. 1–2+ years leading or mentoring developers (as a team lead, tech lead, or senior mentor). At least 3 end-to-end Zoho implementations delivered, involving multiple apps and external integrations. Zoho Ecosystem (In-Depth)Deluge (expert): maps, lists, collections, invoke Url, connections, error handling, bulk operations, and working within execution and statement limits. Zoho CRM: custom modules, layouts, blueprints, workflows, assignment and approval rules, Client Script, Canvas, COQL, and CRM REST APIs. Zoho Creator: application design, forms, reports, pages, workflows, custom permissions, and Creator APIs. Zoho Books / Inventory, Desk, People, Projects, Analytics: configuration, customisation, and cross-app automation. Widgets: building custom widgets for CRM, Creator, Desk, and other apps with HTML, CSS, Java Script, and the Zoho JS SDK; packaging and deploying with the Zoho Extension Toolkit (ZET). Extensions: building and packaging extensions through the Zoho Developer Console / Sigma (Marketplace publishing is a bonus). Zoho Catalyst: serverless functions, Data Store, cron jobs, and knowing when to move logic out of Deluge. Integrations: REST APIs, webhooks, OAuth 2. 0, Zoho Flow, and connecting Zoho with payment gateways, ERPs, telephony, Whats App, and e-commerce platforms. Zoho Analytics: data sync, SQL query tables, and dashboard design. Technical Fundamentals Strong Java Script (ES 6+) and working knowledge of at least one of Node. js, Python, or Java. Solid understanding of REST, JSON, authentication flows, and API rate limits. SQL and relational data modelling. Git and structured release practices. Leadership & Soft Skills Proven ability to plan, delegate, and follow through. Clear communicator with both technical and non-technical audiences; comfortable presenting solutions to stakeholders and leadership. A coaching mindset: you make the people around you better. Strong ownership, sound judgement under pressure, and attention to detail. Preferred Skills (Strong Plus)AIHands-on experience with Zia features such as predictions, anomaly detection, Zia in CRM and Desk, and Zoho's newer agent capabilities. Experience integrating LLM APIs (for example Anthropic Claude, Open AI, or Google Gemini) into Zoho workflows via Deluge invoke Url or Catalyst functions. Prompt design, structured (JSON) outputs, and guardrails for using AI in business processes. Familiarity with Catalyst AI services such as Quick ML and Zia services. MCP (Model Context Protocol)Understanding of MCP concepts: servers, clients, tools, resources, prompts, and transports (stdio and HTTP/SSE). Experience configuring Zoho MCP servers to expose Zoho apps to AI assistants such as Claude, including scoping which tools and data are available. Bonus: has built a custom MCP server (Node. js or Python) that wraps Zoho or other APIs. Awareness of security considerations, including OAuth scopes, least-privilege tool access, sensitive data exposure, and audit logging. Other Zoho certifications (for example Zoho CRM Certified Administrator / Developer or Zoho Creator Certified Developer). Experience at a Zoho Partner agency. Exposure to Agile / Scrum delivery using Zoho Projects, Jira, or similar tools. Education Bachelor's degree in Computer Science, Software Engineering, Information Technology, or a related field, or equivalent practical experience.",oxiliry-logo-full-magenta@2x.png,https://pk.linkedin.com/company/oxiliry,Oxiliry,https://oxiliry.com/wp-content/uploads/2025/05/logo-white-1-1024x375.png,Information Technology & Services,2007,Privately Held,http://www.oxiliry.com,"Islamabad, Pakistan","We connect talented individuals with meaningful opportunities by supporting global businesses with reliable staffing, fair HR practices, and employee-focused solutions that create better workplaces.
 
 Our focus is simple: connect talent with purpose, support teams with integrity, and create workplaces where people do their best work. Whether you are growing your business or shaping your career, we are here to make every step count.
@@ -4373,78 +4382,3 @@ On a global landscape, Systems Limited has proven itself as a driving force in l
 
 Our work philosophy is simple - deliver quality & engineer value by generating flexible software solutions. Our ecosystem of connected work verticals helps promote inclusivity and foster the company’s winning culture that fortifies its strength as the 1 IT exporter in Pakistan.
 Phone: +97143693525",https://pk.linkedin.com/jobs/view/itil-support-manager-at-systems-limited-4501937242,2027-03-17,
-SDR (LAHORE-ONSITE),Full-time,Bachelor's Degree,1 - 2 Years,"Lahore, Punjab, Pakistan",Telephone Call Centers,2026-12-17,2027-03-17,"Speak with US decision-makers, create qualified sales opportunities, and earn commission on qualifying closed sales. Position details.
-• Location: 17, 1-C 1 College Road, Township, Ahmed Avenue, Lahore
-• Work arrangement: Strictly on-site
-• Schedule: Monday to Friday, 6: 00 PM–3: 00 AM
-• Weekends: Off
-• Employment type: Full-time
-• Market: United States
-• Compensation: Competitive fixed monthly salary, 6% commission on qualifying closed sales based on lead source, and performance bonuses About the role BPO Impact is hiring an experienced and articulate Sales Development Representative for its US B 2 B construction services campaign. In this role, you will speak with architects, engineers, contractors, builders, and construction company owners. You will identify project needs, explain the value of Smart Constructs’ services, and turn qualified conversations into sales opportunities. This is a quota-driven international sales role for someone who can prospect confidently and sell value rather than simply follow a script. It is not a customer-service or basic call-center position. About BPO Impact and Smart Constructs BPO Impact is a business process outsourcing company with more than 25 years of experience supporting clients worldwide across customer support, lead generation, finance, HR, data, and technical support. You will work on the Smart Constructs US construction services campaign. Smart Constructs helps architects, engineers, contractors, builders, and construction companies move projects from planning to permitting more efficiently through services such as:
-• Estimating and material takeoffs
-• CAD, architectural, and civil drafting
-• Building information modeling (BIM)
-• 3 D rendering
-• MEP and HVAC drafting
-• Permit-ready documentation
-• Engineering and architectural stamps, where applicable Learn more:
-• BPO Impact
-• Smart Constructs What you’ll do
-• Call US architects, engineers, general contractors, subcontractors, builders, HVAC and roofing contractors, and construction company owners.
-• Lead discovery conversations to understand prospects’ projects, requirements, and pain points.
-• Qualify prospects based on need, authority, timeline, and project potential.
-• Present Smart Constructs’ services in clear business terms.
-• Handle objections confidently and professionally.
-• Book qualified appointments and generate sales opportunities.
-• Follow up consistently with prospects and clients.
-• Nurture existing client relationships and identify repeat-business opportunities.
-• Maintain accurate CRM records and sales notes.
-• Work with the sales and campaign teams to improve lead quality and conversion. Daily KPIs Your primary daily target is 60 connected calls on each working day. A connected call means a real conversation with a prospect or client, not simply a dial attempt. Additional performance measures include:
-• Qualified appointments booked
-• Opportunities generated
-• Conversion rate
-• Follow-up completion
-• CRM accuracy
-• Sales from new leads
-• Sales from company-provided leads
-• Repeat-client sales
-• Revenue contribution What we’re looking for
-• Experience in outbound B 2 B sales, business development, lead generation, appointment setting, or international sales. Relevant titles may include SDR, BDR, BDE, or similar.
-• Clear, fluent, neutral, and professional spoken English that is easy for US clients to understand. American or British exposure is a plus; accent imitation is not required.
-• A consultative and natural selling style, supported by strong listening, questioning, and persuasion skills.
-• Confidence speaking with business owners and senior decision-makers.
-• The ability to explain technical services in simple business language.
-• Strong CRM discipline and accurate sales documentation.
-• Resilience, self-motivation, and a team-first attitude.
-• Availability for a fixed night shift and strictly on-site work in Township, Lahore. Preferred qualifications The following are preferred but not strict requirements:
-• At least 1–2 years of relevant sales experience
-• Experience selling to US, UK, Australian, or other international markets
-• Experience in an established B 2 B, Saa S, technology, telecom, or international-sales organization, such as Motive or Podium
-• Experience selling construction, architecture, engineering, real estate, software, or other technical services
-• English-medium education, such as O/A Levels or equivalent
-• A degree in business, communications, English, engineering, architecture, or marketing Communication ability and proven performance matter most. Compensation and benefits
-• Competitive fixed monthly salary
-• Performance bonuses
-• Sales training and ongoing coaching
-• Direct exposure to the US market
-• Long-term growth opportunities in international B 2 B sales
-• Commission on qualifying closed sales:
-• Cold calls and new leads: 6%
-• Company-provided leads: 3%
-• Repeat clients: 3%Commission rates are flat and do not change based on the number of deals closed in a month. Commission is subject to BPO Impact’s written commission policy, eligibility criteria, and payment terms. Salary and expected earnings will be discussed confidentially with shortlisted candidates. This role may be a good fit if you
-• Have professional outbound sales experience and can hold a confident business conversation with a US prospect.
-• Know how to qualify and progress an opportunity.
-• Can sell the value of a service instead of reading from a script.
-• Are comfortable making 60 connected calls per day.
-• Can work on-site from 6: 00 PM to 3: 00 AM, Monday to Friday.
-• Are motivated by measurable targets and performance-based earnings.
-• Want to build a long-term career in international B 2 B sales. This role may not be suitable if you are looking only for inbound support work or are uncomfortable with outbound targets. Hiring process 1. HR Associate screening 2. On-site or remote first-round interview and sales assessment 3. Final interview with the Managing Director How to apply Apply here: https://lnkd. in/dpr MJ 6 Ux Please include the following in your application:
-• Total sales experience
-• Previous company or campaign
-• International markets handled
-• Current location
-• Current salary and expected salary
-• Notice period
-• Confirmation that you can work strictly on-site in Township, Lahore, from 6: 00 PM to 3: 00 AMBPO Impact is the hiring employer and an equal opportunity employer. The selected candidate will work on the Smart Constructs US construction services campaign.",https://lnkd.in/dprMJ6UxPlease,https://pk.linkedin.com/company/bpoimpact,BPO Impact,https://media.licdn.com/dms/image/v2/D4D0BAQGJlY87Z1zLFA/img-crop_100/B4DZnFTWqZGkAM-/0/1759951811940?e=2147483647&v=beta&t=lcytaLqbD-FFnQQfz5CeC5FtNuPBjqHASzZpG4CCJhM,Telephone Call Centers,,Partnership,http://www.bpoimpact.com,"Lahore, Punjab","Building smarter outsourcing solutions for a global audience.
-
-At BPO Impact, we’re creating opportunities, growing teams, and driving real results — one call at a time.",https://pk.linkedin.com/jobs/view/sdr-lahore-onsite-at-bpo-impact-4501606957,2027-03-17,
